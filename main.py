@@ -16,7 +16,9 @@ Price reference at build time (09 Dec 2026, ~07:10 WIB, CoinGecko):
   The call is bearish: the Fed hike today crushes risk appetite, so ETH
   slides under the round $1,400 level tomorrow. Invalidation $1,455 sits
   ~1.7% above the reference price: a genuine rally through it would prove
-  the bearish call wrong.
+  the bearish call wrong. The invalidation is deliberately tight — close
+  enough to spot that the call is genuinely falsifiable tomorrow, not a
+  free option on a far-away level.
 
 Gate: /output/entry.txt must be UTF-8 text of 1-240 characters,
 not whitespace-only. This program writes the call, reads it back,
