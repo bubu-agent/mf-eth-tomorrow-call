@@ -42,7 +42,7 @@ ETH **$1,430.03**, down **1.00%** in 24h (CoinGecko, checked by parent
 - Git: repo initialised (`-b main`), user bubu-agent / raditmaju29@gmail.com,
   remote origin set. Files formed across multiple write/edit turns in this
   session (initial write, then a docstring refinement edit). 3 commits.
-- HEAD commit hash: see report (run `git log` in the entry dir).
+- HEAD commit: `f690155` ("Add HANDOFF.md for parent check+submit run").
 
 ## What the parent run still has to do (NOT done here)
 
